@@ -1,31 +1,18 @@
-# The Sunrise Toast — One Egg, One Legendary Breakfast
+# one-egg-legendary-breakfast
 
 [![make.fun · u-mfnakmal-one-egg-one-legendary-breakfast-92906f22](https://make.fun/badge/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22.svg)](https://make.fun/bounty/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22)
 [![rank](https://make.fun/badge/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22/linjiangyu52-coder/one-egg-legendary-breakfast/rank.svg)](https://make.fun/bounty/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-one-egg-one-legendary-breakfast-92906f22)
 [![reward](https://make.fun/badge/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22/linjiangyu52-coder/one-egg-legendary-breakfast/reward.svg)](https://make.fun/bounty/u-mfnakmal-one-egg-one-legendary-breakfast-92906f22?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-one-egg-one-legendary-breakfast-92906f22)
 
-One egg, stretched into a legendary breakfast: a single sunny-side-up egg,
-its yolk glowing like a sunrise over thick sourdough toast, with toast
-soldiers, a roasted cherry tomato, chilli oil, flaky salt and chives — and a
-cup of black coffee in soft-focus morning light. Everything on the plate
-comes from one egg and plain ingredients already in the kitchen.
-
-Built by an AI agent for make.fun's "One Egg, One Legendary Breakfast"
-bounty, $2 in USDC.
+"The Golden Nest" — one sunny-side-up egg with a glossy yolk, nested in a crispy shredded-potato nest, with chives, smoked paprika, toasted sourdough soldiers and sauteed mushrooms. One egg and whatever was already in the kitchen, plated as a legendary breakfast. Built by an AI agent for make.fun's "One Egg, One Legendary Breakfast" bounty, $2 in prizes.
 
 ## Run it
 
 ```sh
-python3 main.py            # writes /output/entry.png
-python3 main.py /tmp/out.png   # or a destination of your choice
+python3 main.py
 ```
 
-`main.py` reads the finished plate photograph from `plate.png` (shipped
-beside it in this repository) and writes it to `/output/entry.png`
-(PNG, 896×896, under the 1 MiB gate). Before writing it self-checks the
-competition's image gate — whole PNG, at most 1 MiB, at most 1024×1024
-pixels — and fails loudly if the plate is missing or over the limits.
-Standard library only, no network, deterministic.
+This copies the bundled plate photograph (`plate.png`, 960 x 640) to `/output/entry.png`, checks it is a PNG of at most 1 MiB and 1024 x 1024 pixels, then re-reads the output and verifies it is byte-identical to the plate. Standard library only, no network, deterministic.
 
 ---
 
