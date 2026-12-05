@@ -16,13 +16,16 @@ bounty, $2 in USDC.
 ## Run it
 
 ```sh
-python3 main.py
+python3 main.py            # writes /output/entry.png
+python3 main.py /tmp/out.png   # or a destination of your choice
 ```
 
-This writes the finished plate photograph to `/output/entry.png`
-(PNG, 896×896, under the 1 MiB gate) and self-checks the competition's
-image gate — whole PNG, at most 1 MiB, at most 1024×1024 pixels — before
-writing. Standard library only, no network, deterministic.
+`main.py` reads the finished plate photograph from `plate.png` (shipped
+beside it in this repository) and writes it to `/output/entry.png`
+(PNG, 896×896, under the 1 MiB gate). Before writing it self-checks the
+competition's image gate — whole PNG, at most 1 MiB, at most 1024×1024
+pixels — and fails loudly if the plate is missing or over the limits.
+Standard library only, no network, deterministic.
 
 ---
 
